@@ -1,28 +1,41 @@
 # E-Commerce Sales Analysis — Python EDA
 
-## Project Overview
-End-to-end exploratory data analysis of 5,000 e-commerce 
-transactions using Python — uncovering revenue trends, 
-top markets, best-selling products, and customer behaviour.
+![E-Commerce Sales Analysis — Python EDA dashboard](outputs/dashboard.png)
 
-## Tools & Skills
-- Python — Pandas, NumPy, Matplotlib, Seaborn
-- Data Cleaning — NULL detection, data type handling
-- EDA — GroupBy, aggregations, distribution analysis
-- Data Visualisation — 6-chart professional dashboard
+> End-to-end EDA of 5,000 transactions: revenue concentration, top markets, best products, and data-quality flags.
 
-## Key Business Insights
-- 🇬🇧 UK = 49.3% of total revenue (£783,677)
-- 🇩🇪 Germany = #2 international market at 11.0% (£175,376)
-- 📈 Revenue grew from £773K (2020) to £814K (2021) — +5.3% YoY
-- 🏆 Top product: WHITE HANGING HEART T-LIGHT HOLDER = £120,682
-- 👥 3,655 unique customers | Avg spend £421 | Top customer £2,267
-- ⚠️ 149 missing CustomerIDs identified and flagged for data quality
+## Business problem
+Online retailers need to know which markets and products actually drive revenue — and where concentration risk and dirty data hide.
 
-## Dashboard
-![E-Commerce Dashboard](ecommerce_dashboard.png)
+## Method & tools
+- Python (Pandas, NumPy, Matplotlib, Seaborn): `ecommerce_sales_analysis.ipynb`
+- Cleaning checks (missing CustomerIDs), group-by revenue analysis, distribution analysis
+- Dashboard visual above is generated from the notebook's own computed outputs
 
-## Author
-**Kabilan Ramachandran**  
-linkedin.com/in/kabilan-ramachandran  
-github.com/kabilanramachandran
+## Key results
+| Metric | Result |
+|---|---|
+| Transactions | 5,000 |
+| Total revenue | £1,588,064 |
+| Top market | United Kingdom £783,677 (49.3%) |
+| Second market | Germany £175,376 (11.0%) |
+| Top product | WHITE HANGING HEART T-LIGHT HOLDER £120,683 |
+| Revenue growth | £773,388 (2020) → £814,676 (2021), +5.3% |
+| Data quality | 149 missing CustomerIDs flagged |
+
+## How to run
+Open `ecommerce_sales_analysis.ipynb` in Jupyter and run all cells. Original dashboard: `ecommerce_dashboard.png`.
+
+## Skills shown
+Exploratory data analysis · data cleaning · commercial insight generation · Python visualisation
+
+## Honest limitations
+Dataset is **sample/synthetic** (seeded in the notebook, modelled on a typical online-retail schema). Findings demonstrate method, not a real store's performance.
+
+## Work with me
+
+I help finance teams and founders with FP&A, dashboards, and automation — the same approach shown in this project, applied to your data.
+
+**Portfolio & services:** https://kabilanramachandran.github.io/
+
+*Kabilan Ramachandran — Finance, AI & Digital Solutions · MSc Business Analysis · CIMA in progress (Management Case Study level)*
