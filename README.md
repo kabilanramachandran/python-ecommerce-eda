@@ -1,5 +1,7 @@
 # E-Commerce Sales Analysis — Python EDA
 
+> The friendly version first — full detail underneath.
+
 ![E-Commerce Sales Analysis — Python EDA dashboard](outputs/dashboard.png)
 
 > End-to-end EDA of 5,000 transactions: revenue concentration, top markets, best products, and data-quality flags.
